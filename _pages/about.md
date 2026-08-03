@@ -60,6 +60,20 @@ Hi! I am Hyunseo Lee. I am majoring in Computer Science at Kyungpook National Un
 <table style="width:100%; border-collapse: collapse; margin-top:18px;">
   <tr>
     <td style="width:25%; vertical-align: top; padding-right: 20px;">
+      <strong>Sep. 2026 – Current</strong>
+    </td>
+    <td style="width:75%; vertical-align: top;">
+      <strong>
+        <a href="https://www.kaist.ac.kr/kr/">Korea Advanced Institute of Science and Technology</a>
+      </strong>, Daejeon, South Korea<br>
+      Integrated MS & PhD. in 
+      <a href="https://ee.kaist.ac.kr/">Electrical Engineering</a>
+    </td>
+  </tr>
+  <tr><td colspan="2" style="height:18px;"></td></tr>
+
+  <tr>
+    <td style="width:25%; vertical-align: top; padding-right: 20px;">
       <strong>Mar. 2021 – Sep. 2026</strong>
     </td>
     <td style="width:75%; vertical-align: top;">
