@@ -24,13 +24,13 @@ Reliable trajectory prediction from infrastructure-only CCTV is difficult due to
 
 The full pipeline includes camera geometry recovery, dataset generation, map integration, and forecasting model adaptation:
 
-| Component | Description |
-|:----------|:------------|
-| **Monocular Camera Calibration** | Estimate homography from CCTV views to BEV using learning-based auto-calibration and RANSAC constraints |
-| **Dataset Construction** | Convert detections/tracks into V2X-Seq-style trajectory records (`type`, `x`, `y`, `theta`, timestamp), then generate infrastructure-aligned scenes |
-| **HD-Map Integration** | Build map annotations directly from converted BEV space for infrastructure-only prediction |
-| **Model Benchmarking** | Evaluate infrastructure-only variants of **HiVT**, **V2X-Graph** (without IA), and proposed **V2ITrajNet** |
-| **Interestingness Target Selection** | Rank target agents by motion pattern importance (turning/lateral behavior) to improve training focus |
+| Component                            | Description                                                                                                                                         |
+| :----------------------------------- | :-------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Monocular Camera Calibration**     | Estimate homography from CCTV views to BEV using learning-based auto-calibration and RANSAC constraints                                             |
+| **Dataset Construction**             | Convert detections/tracks into V2X-Seq-style trajectory records (`type`, `x`, `y`, `theta`, timestamp), then generate infrastructure-aligned scenes |
+| **HD-Map Integration**               | Build map annotations directly from converted BEV space for infrastructure-only prediction                                                          |
+| **Model Benchmarking**               | Evaluate infrastructure-only variants of **HiVT**, **V2X-Graph** (without IA), and proposed **V2ITrajNet**                                          |
+| **Interestingness Target Selection** | Rank target agents by motion pattern importance (turning/lateral behavior) to improve training focus                                                |
 
 ---
 
@@ -38,10 +38,10 @@ The full pipeline includes camera geometry recovery, dataset generation, map int
 
 The proposed **V2ITrajNet (with map)** achieved the best performance on the Cheonan-built dataset:
 
-| Model | minADE | minFDE | MR |
-|:------|-------:|-------:|---:|
-| HiVT (w map) | 1.033 | 1.543 | 0.204 |
-| V2X-Graph (w map) | 0.996 | 1.517 | 0.212 |
+| Model                        |    minADE |    minFDE |        MR |
+| :--------------------------- | --------: | --------: | --------: |
+| HiVT (w map)                 |     1.033 |     1.543 |     0.204 |
+| V2X-Graph (w map)            |     0.996 |     1.517 |     0.212 |
 | **V2ITrajNet (w map, Ours)** | **0.943** | **1.288** | **0.162** |
 
 <div class="card mt-5 mb-5 p-4" style="background-color: #f8f9fa; border-left: 4px solid #28a745;">
@@ -51,13 +51,13 @@ Compared with map-enabled baselines, V2ITrajNet achieved the lowest displacement
 
 <h3 style="margin-top: 2.5rem; margin-bottom: 1.2rem;">Dataset Statistics (Cheonan CCTV)</h3>
 
-| Item | Value |
-|:-----|------:|
-| Total Scenes | 7,364 |
-| Total Rows | 21,389,113 |
-| Total Actors | 528,501 |
-| Total Targets | 1,501,136 |
-| Timestamps per Scene | 80 |
+| Item                 |      Value |
+| :------------------- | ---------: |
+| Total Scenes         |      7,364 |
+| Total Rows           | 21,389,113 |
+| Total Actors         |    528,501 |
+| Total Targets        |  1,501,136 |
+| Timestamps per Scene |         80 |
 
 ---
 

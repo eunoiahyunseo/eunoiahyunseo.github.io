@@ -23,11 +23,11 @@ Translating SAR observations into photo-realistic optical images is fundamentall
 
 OSCAR integrates three core innovations:
 
-| Component | Description |
-|:----------|:------------|
-| **Cross-Modal Semantic Alignment** | Establishes an Optical-Aware SAR Encoder by transferring robust semantic knowledge from an optical reference model to the SAR processor |
+| Component                                     | Description                                                                                                                                             |
+| :-------------------------------------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| **Cross-Modal Semantic Alignment**            | Establishes an Optical-Aware SAR Encoder by transferring robust semantic knowledge from an optical reference model to the SAR processor                 |
 | **Semantically-Grounded Generative Guidance** | Implements a specialized ControlNet combining class-aware text prompts for broader context with hierarchical visual prompts for local spatial direction |
-| **Uncertainty-Aware Objective** | Explicitly models aleatoric uncertainty to dynamically adjust reconstruction focus, addressing speckle-induced ambiguity challenges |
+| **Uncertainty-Aware Objective**               | Explicitly models aleatoric uncertainty to dynamically adjust reconstruction focus, addressing speckle-induced ambiguity challenges                     |
 
 ---
 

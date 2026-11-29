@@ -21,26 +21,29 @@ Why use flow matching over autoregressive transformers for sketch generation?
 
 ## Motivation
 
-| Autoregressive Transformers | Flow Matching |
-|:----------------------------|:--------------|
-| Sequential token generation | Parallel generation |
-| Cannot revise past decisions | Iterative refinement |
-| Limited task flexibility | Flexible conditioning |
+| Autoregressive Transformers  | Flow Matching         |
+| :--------------------------- | :-------------------- |
+| Sequential token generation  | Parallel generation   |
+| Cannot revise past decisions | Iterative refinement  |
+| Limited task flexibility     | Flexible conditioning |
 
 ---
 
 ## Approach
 
 **Dual Modality Architecture**
+
 - CNN encoder for rendered sketch images (UDF representation)
 - Transformer encoder for stroke sequences
 
 **Key Components**
+
 - **VQ-VAE**: Discrete codebook learning for structured representations
 - **CFG**: Classifier-Free Guidance adapted for discrete state-space models
 - **MDM vs DFM**: Ablation study comparing Masked Diffusion and Discrete Flow Matching
 
 **Target Tasks**
+
 - Stroke infilling
 - Layout generation with given strokes
 - Sketch generation with given layout
@@ -49,12 +52,11 @@ Why use flow matching over autoregressive transformers for sketch generation?
 
 ## Datasets
 
-| Dataset | Description |
-|:--------|:------------|
-| MNIST | 32x32 grayscale handwritten digits |
-| QuickDraw | Simple stroke-based sketches |
+| Dataset         | Description                               |
+| :-------------- | :---------------------------------------- |
+| MNIST           | 32x32 grayscale handwritten digits        |
+| QuickDraw       | Simple stroke-based sketches              |
 | Creative Sketch | Complex multi-stroke sketches with labels |
-
 
 ---
 
